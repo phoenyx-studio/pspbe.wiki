@@ -9,3 +9,7 @@ The Root user of the system is allowed to see the lists of any entities (includi
 ### Elements of the system
 
 Entity Framework Core is used as ORM. MySql is used as database-engine.
+
+### Links
+
+[Initial start. How to make the application work](https://github.com/phoenyx-studio/pspbe/wiki/Initial-start.-How-to-make-the-application-work)
